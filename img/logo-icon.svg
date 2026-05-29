@@ -1,0 +1,27 @@
+<svg viewBox="0 0 380 380" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Versión icono (sin "CONSULT") para el header — colores claros sobre fondo petróleo -->
+
+  <!-- Arco izquierdo (blanco sobre fondo oscuro) -->
+  <path d="M 93 57 A 120 120 0 0 0 68 245 L 68 285 L 162 285"
+        stroke="#FFFFFF" stroke-width="28" fill="none"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Arco superior petróleo → blanco semitransparente -->
+  <path d="M 213 57 A 120 120 0 0 1 256 101"
+        stroke="rgba(255,255,255,0.85)" stroke-width="28" fill="none" stroke-linecap="round"/>
+
+  <!-- Arco inferior petróleo → blanco semitransparente -->
+  <path d="M 256 219 A 120 120 0 0 1 213 262"
+        stroke="rgba(255,255,255,0.85)" stroke-width="28" fill="none" stroke-linecap="round"/>
+
+  <!-- Cuadrados rosas -->
+  <rect x="263" y="119" width="22" height="22" rx="3" fill="#D13284"/>
+  <rect x="263" y="148" width="22" height="22" rx="3" fill="#D13284"/>
+
+  <!-- LT blanco -->
+  <text x="78" y="252"
+        font-family="'Arial Black', 'Franklin Gothic Heavy', Impact, Arial, sans-serif"
+        font-weight="900" font-size="125" fill="#FFFFFF" letter-spacing="-3">LT</text>
+
+</svg>
